@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alflyoverseas-cloud.github.io/AL-FLY-OVERSEAS-/sitemap.xml
